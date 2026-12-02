@@ -1,0 +1,198 @@
+/* ------------------------------------------------------------------ */
+/* Landing — hero section                                              */
+/* Loaded after style.css; overrides the base .hero layout.            */
+/* ------------------------------------------------------------------ */
+
+.hero {
+    display: block;
+    max-width: none;
+    margin: 0;
+    padding: 5rem 2rem 5rem;
+    background: #ffffff;
+    text-align: center;
+}
+
+.hero-inner {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+/* Pill badge */
+.hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.5rem 1.4rem;
+    background: #e9f5ef;
+    border: 1px solid #c3e2d1;
+    border-radius: 999px;
+    color: #2f6f4f;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-bottom: 2.25rem;
+}
+
+.hero-pill-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #3f9a6e;
+}
+
+/* Heading */
+.hero-heading {
+    font-family: var(--font-body);
+    font-size: clamp(2.75rem, 6vw, 4.25rem);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    margin-bottom: 1.75rem;
+}
+
+.hero-heading-accent { color: #3f9a6e; }
+
+/* Sub-copy */
+.hero-lede {
+    font-size: 1.3rem;
+    line-height: 1.7;
+    color: var(--ink-muted);
+    max-width: 620px;
+    margin: 0 auto 2.75rem;
+}
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 0.95rem 2.5rem;
+    background: var(--ink);
+    color: #ffffff;
+    border-radius: var(--radius-md);
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.hero-btn:hover { background: var(--accent); }
+
+/* Dashboard preview */
+.hero-dash {
+    max-width: 1000px;
+    margin: 4.5rem auto 0;
+    padding: 1.5rem 1.75rem 1.75rem;
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    text-align: left;
+}
+
+.hero-dash-dots {
+    display: flex;
+    gap: 0.55rem;
+    margin-bottom: 1.25rem;
+}
+
+.hero-dash-dots .dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+}
+
+.dot-red    { background: #e89a96; }
+.dot-yellow { background: #f2cd7c; }
+.dot-green  { background: #a8dcc4; }
+
+.hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.1rem;
+    margin-bottom: 1.1rem;
+}
+
+.hero-stat {
+    display: flex;
+    flex-direction: column;
+    padding: 1.4rem 1.6rem;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+}
+
+.hero-stat-label {
+    font-size: 1rem;
+    color: var(--ink-faint);
+    margin-bottom: 0.6rem;
+}
+
+.hero-stat-value {
+    font-size: 1.95rem;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.2;
+    margin-bottom: 0.45rem;
+}
+
+.hero-stat-note {
+    font-size: 1rem;
+    color: var(--ink-faint);
+}
+
+.note-up   { color: #d64545; }
+.note-good { color: #3f9a6e; }
+
+.hero-cats {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    padding: 1.5rem 1.6rem;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+}
+
+.hero-cat-row {
+    display: grid;
+    grid-template-columns: 5rem 1fr;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hero-cat-name {
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--ink-soft);
+}
+
+.hero-cat-track {
+    height: 13px;
+    background: #f0eee8;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.hero-cat-fill {
+    height: 100%;
+    border-radius: 999px;
+}
+
+.fill-food   { background: #e3a444; }
+.fill-travel { background: #4a86d6; }
+.fill-bills  { background: #7f74d0; }
+
+/* Responsive */
+@media (max-width: 900px) {
+    .hero-stats { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+    .hero { padding: 3rem 1rem; }
+    .hero-lede { font-size: 1.1rem; }
+    .hero-dash { padding: 1.25rem; }
+}
